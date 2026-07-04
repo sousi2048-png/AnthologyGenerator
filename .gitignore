@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local app state
+anthology_gui_settings.json
+
+# Generated anthology files
+Anthology_*.docx
+Anthology_*.pdf
+*_Complete.docx
+*_Complete.pdf
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Microsoft Office temporary files
+~$*.docx
+~$*.doc
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
