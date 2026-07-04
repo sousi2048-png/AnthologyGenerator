@@ -4,6 +4,10 @@ AnthologyGenerator is a desktop tool for combining multiple Word manuscripts int
 
 It is designed for editors who need to collect manuscripts from several authors, confirm metadata, reorder works by drag and drop, and generate a finished Word document with a table of contents.
 
+## Screenshot
+
+![AnthologyGenerator application screen](assets/appimage.jpg)
+
 ## Features
 
 - Combine multiple `.docx` manuscripts into one anthology document.
@@ -24,6 +28,8 @@ AnthologyGenerator/
 ├── anthology_gui.spec            # PyInstaller build settings
 ├── requirements.txt              # Runtime dependencies
 ├── requirements-dev.txt          # Build/test dependencies
+├── assets/
+│   └── appimage.jpg              # Application screenshot
 ├── template.docx                 # Output style template
 ├── matubi.docx                   # Optional final-page template
 ├── manuscript_template.docx      # Blank manuscript input template
